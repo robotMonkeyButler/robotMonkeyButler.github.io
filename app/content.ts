@@ -108,7 +108,7 @@ export const publications = [
     venue: 'The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 main) (Oral Presentation)',
     image: '/images/idea.png', imageAlt: '',
     imageRatio: '',
-    links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2605.20616' }],
+    links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2609.00747' }],
   },
   {
     id: 'paper-9',
@@ -117,7 +117,7 @@ export const publications = [
     venue: 'The 28th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI 2025)',
     image: '/images/ukan.png', imageAlt: '',
     imageRatio: '',
-    links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2605.20616' }, {label: 'Code', url: 'https://github.com/Math-ML-X/implicit-conukan'}],
+    links: [{ label: 'Paper', url: 'https://arxiv.org/pdf/2503.03141' }, {label: 'Code', url: 'https://github.com/Math-ML-X/implicit-conukan'}],
   },
 ];
 
