@@ -83,6 +83,10 @@ p, h1, h2, h3 { margin: 0; }
 .social-link[href]:hover { color: var(--link-hover-color); background: var(--muted); border-color: var(--link-color); }
 .contact-links svg { flex-shrink: 0; }
 .contact-links .unfilled { color: #7a8794; border-color: #e5e9ed; }
+.news { margin-top: calc(22px * var(--spacing-scale)); border-top: 1px solid var(--border); padding-top: calc(18px * var(--spacing-scale)); }
+.news ul { display: flex; flex-direction: column; gap: calc(10px * var(--spacing-scale)); }
+.news li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: calc(8px * var(--spacing-scale)); font-size: 0.8125rem; line-height: 1.6; color: #58616d; }
+.news-date { font-size: 0.75rem; line-height: 1.75; color: #6d7d8b; white-space: nowrap; }
 main { min-width: 0; }
 .intro-copy { color: #58616b; font-size: 1.125rem; font-weight: 400; line-height: 1.9; }
 .intro-copy p + p { margin-top: calc(14px * var(--spacing-scale)); }
@@ -138,6 +142,8 @@ footer a { display: flex; gap: calc(12px * var(--spacing-scale)); align-items: c
 .skip-link:focus { top: 16px; }
 @media (min-width: 1400px) { .site-shell { max-width: 1260px; } .page-layout { column-gap: calc(91px * var(--spacing-scale)); grid-template-columns: 244px minmax(0, 1fr); } }
 @media (max-width: 1000px) { .site-shell { padding: 0 calc(32px * var(--spacing-scale)); } .page-layout { column-gap: calc(42px * var(--spacing-scale)); grid-template-columns: 200px minmax(0, 1fr); } .publication, .education-item { grid-template-columns: 155px minmax(0, 1fr); gap: calc(20px * var(--spacing-scale)); } .publication { grid-template-columns: 180px minmax(0, 1fr); } .wordmark-note { display: none; } }
+/* 侧栏（含 News）约 760px 高；屏幕比这矮时取消固定，否则底部的新闻会被截掉。News 文字变长后可调大这个数。 */
+@media (max-height: 779px) { .profile { position: static; } }
 @media (max-width: 760px) {
   .site-shell { padding: 0 calc(24px * var(--spacing-scale)); }
   .masthead { min-height: 80px; gap: calc(18px * var(--spacing-scale)); flex-wrap: wrap; padding: calc(20px * var(--spacing-scale)) 0; }
@@ -151,6 +157,7 @@ footer a { display: flex; gap: calc(12px * var(--spacing-scale)); align-items: c
   .role { margin-top: calc(15px * var(--spacing-scale)); }
   .contact-links { margin-top: calc(18px * var(--spacing-scale)); }
   .contact-links > * { min-height: 40px; }
+  .news { grid-column: 1 / -1; margin-top: 0; }
   .intro-section { padding-bottom: calc(36px * var(--spacing-scale)); }
   .publication, .education-item { grid-template-columns: 160px minmax(0, 1fr); }
   .publication { grid-template-columns: 190px minmax(0, 1fr); }

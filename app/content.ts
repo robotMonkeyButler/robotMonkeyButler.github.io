@@ -23,6 +23,14 @@ export const profile = {
   interests: ['Social Simulation', 'Multiagent Systems', 'Agentic AI', 'Reinforcement Learning', 'LLM forecasting','Collective Intelligence'],
 };
 
+// 侧栏 News：新消息加在最上面，侧栏只显示前 3 条。
+// 正文内链接写成 [显示的文字](https://链接地址)。
+export const news = [
+  { date: '2026.9', text: 'Two papers ([CTM-AI](https://arxiv.org/abs/2605.04097) and [Auto-Dreamer](https://arxiv.org/abs/2605.20616)) accepted by NeurIPS 2026.' },
+  { date: '2026.8', text: 'Enrolled in the MSCS program at UIUC.' },
+  { date: '2026.4', text: 'One paper ([SWM](https://arxiv.org/abs/2606.11482)) accepted by ICML 2026.' },
+];
+
 // authors 直接填写整行作者；**姓名** 加粗，姓名后加 * 标注共同贡献。
 // 加粗姓名后的 *、†、‡ 也会加粗，例如 **Yining Zhao*** 或 **Yining Zhao**†。
 // 例如：'Haofei Yu*, **Yining Zhao***, Lenore Blum, Manuel Blum, Paul Pu Liang'

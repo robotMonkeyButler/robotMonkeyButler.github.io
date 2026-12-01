@@ -1,6 +1,6 @@
 import { GraduationCap, Mail, MapPin } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, XIcon, GoogleScholarIcon } from '@/components/social-icons';
-import { profile, publications, education } from './content';
+import { profile, news, publications, education } from './content';
 import { InlineLinks } from '@/components/inline-links';
 import { AuthorList } from '@/components/author-list';
 import { PublicationImage } from '@/components/publication-image';
@@ -37,6 +37,10 @@ export default function Home() {
               <SocialLink href={profile.scholar} label="Google Scholar"><GoogleScholarIcon /></SocialLink>
             </div>
           </div>
+          {news.length > 0 && <section className="news" aria-labelledby="news-heading">
+            <h2 id="news-heading" className="small-label">NEWS</h2>
+            <ul>{news.slice(0, 3).map((item, i) => <li key={i}><span className="news-date">{item.date}</span><span className="news-text"><InlineLinks text={item.text} /></span></li>)}</ul>
+          </section>}
         </aside>
         <main>
           <section id="intro" className="intro-section" aria-label="Introduction">
