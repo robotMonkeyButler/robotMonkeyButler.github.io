@@ -23,6 +23,12 @@ export const profile = {
   interests: ['Social Simulation', 'Multiagent Systems', 'Agentic AI', 'Reinforcement Learning', 'LLM forecasting','Collective Intelligence'],
 };
 
+// 访客统计（GoatCounter，仅自己可见）：后台在 https://robotmonkeybutler.goatcounter.com
+// 留空 '' 即关闭统计。
+export const analytics = {
+  goatcounterCode: 'robotmonkeybutler',
+};
+
 // 侧栏 News：新消息加在最上面，侧栏只显示前 3 条。
 // 正文内链接写成 [显示的文字](https://链接地址)。
 export const news = [
