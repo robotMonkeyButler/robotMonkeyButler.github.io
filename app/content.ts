@@ -29,9 +29,10 @@ export const analytics = {
   goatcounterCode: 'robotmonkeybutler',
 };
 
-// 侧栏 News：新消息加在最上面，侧栏只显示前 3 条。
+// 侧栏 News：新消息加在最上面，侧栏最多显示 5 条。
 // 正文内链接写成 [显示的文字](https://链接地址)。
 export const news = [
+  { date: '2026.12', text: 'Three papers ([macro2mind](https://arxiv.org/abs/2610.07062), [CoPE](https://arxiv.org/pdf/2610.20597), and [LycoReco](https://openreview.net/forum?id=7wOZfGOW1n)) accepted by ICLR 2027.' },
   { date: '2026.9', text: 'Two papers ([CTM-AI](https://arxiv.org/abs/2605.04097) and [Auto-Dreamer](https://arxiv.org/abs/2605.20616)) accepted by NeurIPS 2026.' },
   { date: '2026.8', text: 'Enrolled in the MSCS program at UIUC.' },
   { date: '2026.4', text: 'One paper ([SWM](https://arxiv.org/abs/2606.11482)) accepted by ICML 2026.' },
@@ -46,7 +47,7 @@ export const publications = [
     id: 'paper-0',
     title: 'Learning to Simulate Individuals from Macro Social Signals',
     authors: '**Yining Zhao**, Bushi Liu, Haofei Yu, Zhengyang Qi, Shanyong Wang, Chuyue Li, Yuxiang Liu, Jiaxuan You',
-    venue: 'Under Review',
+    venue: 'The 15th International Conference on Learning Representations (ICLR 2027)',
     image: '/images/macro2mind.png', imageAlt: '',
     imageRatio: '',
     links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2610.07062' }, { label: 'Code', url: 'https://github.com/ulab-uiuc/social-world-model' }],
@@ -83,7 +84,7 @@ export const publications = [
     id: 'paper-4',
     title: 'Co-evolving Acting and Forecasting for Language Agents',
     authors: 'Haofei Yu, Yixing Chen, **Yining Zhao**, Xuyan Ye, Yuxiang Liu, Zhigang Hua, Yan Xie, Shuang Yang, Jiaxuan You',
-    venue: 'Under Review',
+    venue: 'The 15th International Conference on Learning Representations (ICLR 2027)',
     image: '/images/cope.png', imageAlt: '',
     imageRatio: '',
     links: [{ label: 'Paper', url: 'https://arxiv.org/pdf/2610.20597' }, { label: 'Code', url: 'https://github.com/ulab-uiuc/CoPE' }],
@@ -101,7 +102,7 @@ export const publications = [
     id: 'paper-6',
     title: 'The Action Doesn’t End the Thought: Continuing Computation in Vision-Language-Action Models',
     authors: 'Yuxiang Liu, Tony Zhu, **Yining Zhao**, Gao Huang',
-    venue: 'Under Review',
+    venue: 'The 15th International Conference on Learning Representations (ICLR 2027)',
     image: '/images/lycoco.png', imageAlt: '',
     imageRatio: '',
     links: [{ label: 'Paper', url: 'https://openreview.net/forum?id=7wOZfGOW1n' }, { label: 'Project Page', url: 'https://tonyzoo.com/research/fluffy-bassoon' }],
@@ -114,15 +115,6 @@ export const publications = [
     image: '/images/harness.png', imageAlt: '',
     imageRatio: '',
     links: [{ label: 'Paper', url: 'https://arxiv.org/pdf/2610.05382' }, { label: 'Code', url: 'https://github.com/SwimmingWang/Harness-Search' }],
-  },
-  {
-    id: 'paper-8',
-    title: 'Can Large Language Models Forecast What Researchers Study Next?',
-    authors: 'Fenghai Li, Zihan Tang, Haofei Yu, **Yining Zhao**, Jiaxuan You',
-    venue: 'The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 main) (Oral Presentation)',
-    image: '/images/idea.png', imageAlt: '',
-    imageRatio: '',
-    links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2609.00747' }],
   },
   {
     id: 'paper-9',
@@ -141,3 +133,29 @@ export const education = [
   { id: 'education-3', period: '2023.9 — 2026.6', institution: 'ShanghaiTech University', degree: 'B.Eng. in Computer Science', detail: '', badge: '/images/skd2.png', badgeAlt: '' },
     { id: 'education-2', period: '2024.8 — 2025.5', institution: 'University of Illinois Urbana-Champaign', degree: 'Exchange Student in Computer Science', detail: '', badge: '/images/uiuc1.png', badgeAlt: 'University of Illinois Urbana-Champaign logo' },
 ];
+
+// Misc：新记录放在 entries 最上面。日期和图片可省略，正文支持 [文字](网址)。
+export type Photo = { src: string; alt: string; caption?: string };
+
+type MiscEntry = {
+  title: string;
+  date?: string;
+  paragraphs?: string[];
+  photos?: Photo[];
+};
+
+export const misc = {
+  description: 'In my free time, I enjoy traveling, watching movies, playing video games, and spending time with my three cats and my dog.',
+  gamesIntro: 'I keep a list of some of my favorite games here. I’m a big fan of action games, especially Soulslikes, as well as Metroidvanias. I’m also working on my own indie game and hope to release it someday.',
+  entries: [
+    {
+      title: 'My three cats and my dog',
+      photos: [
+        { src: '/images/pets/orange-tabby.jpg', caption: 'Nuomi', alt: 'An orange tabby with white paws sitting by the window' },
+        { src: '/images/pets/gray-kitten.jpg', caption: 'Dobby', alt: 'A gray kitten resting on a cushion by the stairs' },
+        { src: '/images/pets/blue-eyes.jpg', caption: 'Yimi', alt: 'A blue-eyed kitten leaning over the back of a sofa' },
+        { src: '/images/pets/puppy.jpg', caption: 'A’mu', alt: 'A black and white puppy standing in a tunnel with its tongue out' },
+      ],
+    },
+  ] as MiscEntry[],
+};

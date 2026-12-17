@@ -1,6 +1,7 @@
 import { GraduationCap, Mail, MapPin } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, XIcon, GoogleScholarIcon } from '@/components/social-icons';
 import { profile, news, publications, education } from './content';
+import { SiteNav } from '@/components/site-nav';
 import { InlineLinks } from '@/components/inline-links';
 import { AuthorList } from '@/components/author-list';
 import { PublicationImage } from '@/components/publication-image';
@@ -22,6 +23,7 @@ export default function Home() {
   return <>
     <a className="skip-link" href="#intro">Skip to content</a>
     <div className="site-shell" id="top">
+      <SiteNav current="home" />
       <div className="page-layout">
         <aside className="profile" aria-label="Personal profile">
           <div className="portrait">{profile.photo ? <img src={profile.photo} alt={`Portrait of ${profile.name}`} width={460} height={540} /> : <div className="photo-placeholder"><span className="photo-initials">{profile.initials}<span>.</span></span><span className="photo-label">YOUR PHOTO HERE</span></div>}</div>
@@ -39,7 +41,7 @@ export default function Home() {
           </div>
           {news.length > 0 && <section className="news" aria-labelledby="news-heading">
             <h2 id="news-heading" className="small-label">NEWS</h2>
-            <ul>{news.slice(0, 3).map((item, i) => <li key={i}><span className="news-date">{item.date}</span><span className="news-text"><InlineLinks text={item.text} /></span></li>)}</ul>
+            <ul>{news.slice(0, 5).map((item, i) => <li key={i}><span className="news-date">{item.date}</span><span className="news-text"><InlineLinks text={item.text} /></span></li>)}</ul>
           </section>}
         </aside>
         <main>
