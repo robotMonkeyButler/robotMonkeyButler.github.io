@@ -14,6 +14,7 @@ export const gameGroups: GameGroup[] = [
       { id: '374320', title: 'Dark Souls III', allAchievements: 43 },
       { id: '1245620', title: 'Elden Ring', allAchievements: 42 },
       { id: '814380', title: 'Sekiro: Shadows Die Twice', allAchievements: 34 },
+      { id: '1627720', title: 'Lies of P', allAchievements: 53 },
       { id: '1448440', title: 'Wo Long: Fallen Dynasty' },
     ],
   },
