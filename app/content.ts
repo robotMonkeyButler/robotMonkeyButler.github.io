@@ -151,10 +151,10 @@ export const misc = {
     {
       title: 'My three cats and my dog',
       photos: [
-        { src: '/images/pets/orange-tabby.jpg', caption: 'Nuomi', alt: 'An orange tabby with white paws sitting by the window' },
-        { src: '/images/pets/gray-kitten.jpg', caption: 'Dobby', alt: 'A gray kitten resting on a cushion by the stairs' },
-        { src: '/images/pets/blue-eyes.jpg', caption: 'Yimi', alt: 'A blue-eyed kitten leaning over the back of a sofa' },
-        { src: '/images/pets/puppy.jpg', caption: 'A’mu', alt: 'A black and white puppy standing in a tunnel with its tongue out' },
+        { src: '/images/pets/orange-tabby.jpg', caption: 'Nuomi 糯米', alt: 'An orange tabby with white paws sitting by the window' },
+        { src: '/images/pets/gray-kitten.jpg', caption: 'Dobby 多比', alt: 'A gray kitten resting on a cushion by the stairs' },
+        { src: '/images/pets/blue-eyes.jpg', caption: 'Yimi 薏米', alt: 'A blue-eyed kitten leaning over the back of a sofa' },
+        { src: '/images/pets/puppy.jpg', caption: 'A’mu 阿牧', alt: 'A black and white puppy standing in a tunnel with its tongue out' },
       ],
     },
   ] as MiscEntry[],
