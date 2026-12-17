@@ -146,7 +146,7 @@ type MiscEntry = {
 
 export const misc = {
   description: 'In my free time, I enjoy traveling, watching movies, playing video games, and spending time with my three cats and my dog.',
-  gamesIntro: 'I keep a list of some of my favorite games here. I’m a big fan of action games, especially Soulslikes, as well as Metroidvanias. I’m also working on my own indie game and hope to release it someday.',
+  gamesIntro: 'Of all the games I’ve played, these are some of my favorites. I’m a big fan of action games, especially Soulslikes, as well as Metroidvanias. I’m also working on my own indie game and hope to release it someday.',
   entries: [
     {
       title: 'My three cats and my dog',
